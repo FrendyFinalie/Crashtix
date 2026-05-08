@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>AI Study Assistant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="chat-container">
+      <div class="header">
+        <h2>🤖 AI Study Assistant</h2>
+      </div>
+
+      <div class="chat-box" id="chatBox">
+        <!-- chat muncul di sini -->
+      </div>
+
+      <div class="input-area">
+        <select id="type">
+          <optgroup label="Pemahaman Materi">
+            <option value="ringkas">Ringkas Materi</option>
+            <option value="simple">Jelaskan Sederhana</option>
+            <option value="detail">Jelaskan Detail</option>
+            <option value="poin">Ambil Poin Penting</option>
+            <option value="singkat">Ringkasan 1 Kalimat</option>
+            <option value="kesimpulan">Buat Kesimpulan</option>
+            <option value="mindmap">Buat Mindmap Teks</option>
+          </optgroup>
+          <optgroup label="Latihan & Soal">
+            <option value="contoh">Berikan Contoh Soal</option>
+            <option value="pembahasan">Bahas Soal</option>
+            <option value="latihan">Buat Soal Latihan</option>
+            <option value="quiz">Buat Quiz</option>
+          </optgroup>
+          <optgroup label="Penulisan & Bahasa">
+            <option value="tanya">Tanya Jawab</option>
+            <option value="parafrase">Parafrase Kalimat</option>
+            <option value="grammar">Perbaiki Grammar</option>
+            <option value="translate">Translate (Inggris)</option>
+            <option value="essay">Buat Essay</option>
+          </optgroup>
+          <optgroup label="Produktivitas & Presentasi">
+            <option value="pembuka">Buat Pembuka Presentasi</option>
+            <option value="penutup">Buat Penutup Presentasi</option>
+            <option value="todo">Buat To-do List</option>
+            <option value="rencana">Buat Rencana Belajar</option>
+            <option value="jadwal">Buat Jadwal Belajar</option>
+          </optgroup>
+          <optgroup label="Lainnya">
+            <option value="tips">Tips Belajar Efektif</option>
+            <option value="motivasi">Motivasi Belajar</option>
+          </optgroup>
+        </select>
+
+        <input type="text" id="input" placeholder="Tulis pertanyaan..." />
+        <button onclick="kirim()">Kirim</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
